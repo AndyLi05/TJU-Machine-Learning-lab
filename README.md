@@ -1,2 +1,2 @@
 # TJU-Machine-Learning-lab
-homework of TJU machine learning
+机器学习大作业，对多源海洋环境数据进行分析，探究盐度与营养盐含量变化规律以及识别不同水环境
